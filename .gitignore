@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local environments
+.venv/
+venv/
+
+# Large/raw data artifacts
+data/
+
+# OS metadata
+.DS_Store
+Thumbs.db
